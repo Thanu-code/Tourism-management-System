@@ -148,3 +148,17 @@ See the complete request and response reference in [`API_ENDPOINT_TABLE.md`](./A
 ## Author
 
 Built as a full-stack tourism-management project demonstrating mobile application development, REST API design, MongoDB persistence, authentication, and admin-oriented business workflows.
+
+## Screenshots
+
+| Home | Login | Tour Packages |
+|------|-------|---------------|
+| <img src="screenshots/Home.jpeg" width="250"> | <img src="screenshots/Login.jpeg" width="250"> | <img src="screenshots/TourPackages.jpeg" width="250"> |
+
+| Accommodation | Accommodation Details | Transportation |
+|---------------|-----------------------|----------------|
+| <img src="screenshots/Accomodation.jpeg" width="250"> | <img src="screenshots/Accomodation%20Details.jpeg" width="250"> | <img src="screenshots/Transportation.jpeg" width="250"> |
+
+| Booking | Admin |
+|---------|-------|
+| <img src="screenshots/Booking.jpeg" width="250"> | <img src="screenshots/Admin.jpeg" width="250"> |
